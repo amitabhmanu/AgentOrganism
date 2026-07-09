@@ -1,0 +1,35 @@
+{
+  "clone_creation": {
+    "accepted_readiness": [
+      "ready"
+    ],
+    "allowed_callers": [
+      "stem-agent"
+    ],
+    "max_generation": 2,
+    "require_evaluation_before_registration": true
+  },
+  "commands": {
+    "allowed": [
+      "python -m pytest",
+      "python -m compileall"
+    ],
+    "forbidden_patterns": [
+      "rm ",
+      "del ",
+      "format ",
+      "git reset --hard"
+    ]
+  },
+  "health": {
+    "quarantine_after_failures": 2,
+    "stale_after_days": 14
+  },
+  "schema_version": "0.1",
+  "writes": {
+    "allowed_roots": [
+      ".agentorganism/tasks"
+    ],
+    "shared_workspace_writes": false
+  }
+}

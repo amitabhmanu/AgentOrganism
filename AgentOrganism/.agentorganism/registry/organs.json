@@ -1,0 +1,38 @@
+{
+  "organs": [
+    {
+      "integration_strategy": "role_grouped_report",
+      "name": "Quality Review",
+      "organ_id": "quality-review",
+      "required_capabilities": [
+        "repository_summarization",
+        "test_discovery",
+        "secret_pattern_scanning"
+      ],
+      "required_roles": [
+        "documentation",
+        "testing",
+        "security"
+      ]
+    },
+    {
+      "integration_strategy": "software_delivery_report",
+      "name": "Software Development",
+      "organ_id": "software-development",
+      "required_capabilities": [
+        "use_case_analysis",
+        "python_implementation",
+        "test_execution",
+        "secret_pattern_scanning"
+      ],
+      "required_roles": [
+        "product",
+        "developer",
+        "testing",
+        "security"
+      ]
+    }
+  ],
+  "schema_version": "0.1",
+  "updated_at": "2026-07-08T12:39:15Z"
+}

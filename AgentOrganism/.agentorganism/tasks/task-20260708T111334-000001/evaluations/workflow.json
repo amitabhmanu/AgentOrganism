@@ -1,0 +1,13 @@
+{
+  "evidence": [
+    "C:/Users/Amitabh/projects/AgentOrganism/.agentorganism/tasks/task-20260708T111334-000001/integration-summary.md"
+  ],
+  "schema_version": "0.1",
+  "status": "ready_with_warnings",
+  "subject_id": "task-20260708T111334-000001",
+  "subject_type": "workflow",
+  "warnings": [
+    "security: Secret-like files detected",
+    "security: Unsafe command patterns detected"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "documentation",
+  "description": "Adds documentation-oriented clone guidance.",
+  "capabilities": ["documentation"],
+  "instructions": "instructions.md"
+}

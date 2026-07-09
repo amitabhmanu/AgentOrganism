@@ -1,0 +1,36 @@
+{
+  "evaluation_criteria": [
+    "all required roles produced outputs"
+  ],
+  "integration_strategy": "role_grouped_report",
+  "required_capabilities": [
+    "repository_summarization",
+    "test_discovery",
+    "secret_pattern_scanning"
+  ],
+  "required_roles": [
+    "documentation",
+    "testing",
+    "security"
+  ],
+  "schema_version": "0.1",
+  "steps": [
+    {
+      "capabilities": [],
+      "role": "documentation",
+      "step_id": "documentation-review"
+    },
+    {
+      "capabilities": [],
+      "role": "testing",
+      "step_id": "testing-review"
+    },
+    {
+      "capabilities": [],
+      "role": "security",
+      "step_id": "security-review"
+    }
+  ],
+  "task_id": "task-20260708T111515-000002",
+  "workflow_type": "quality-review"
+}

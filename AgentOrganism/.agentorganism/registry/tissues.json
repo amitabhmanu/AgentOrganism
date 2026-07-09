@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.1",
+  "tissues": [
+    {
+      "description": "Agents that review repository quality.",
+      "name": "Quality Tissue",
+      "roles": [
+        "documentation",
+        "testing",
+        "security"
+      ],
+      "tissue_id": "quality-tissue"
+    }
+  ],
+  "updated_at": "2026-07-08T12:39:15Z"
+}

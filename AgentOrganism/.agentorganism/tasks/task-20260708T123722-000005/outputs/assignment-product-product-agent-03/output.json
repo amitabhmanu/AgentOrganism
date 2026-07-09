@@ -1,0 +1,29 @@
+{
+  "agent_id": "product-agent-03",
+  "artifacts": [
+    "output.md"
+  ],
+  "assignment_id": "assignment-product-product-agent-03",
+  "findings": [
+    {
+      "body": "Build a calculator with add, subtract, multiply, divide, and divide-by-zero validation",
+      "evidence": [],
+      "severity": "info",
+      "title": "Use case framed"
+    },
+    {
+      "body": "Generated app should include source code, pytest tests, and pass the local test command.",
+      "evidence": [],
+      "severity": "info",
+      "title": "Acceptance criteria"
+    }
+  ],
+  "limitations": [
+    "Rule-based product analysis only"
+  ],
+  "role": "product",
+  "schema_version": "0.1",
+  "specialization_requests": [],
+  "status": "completed",
+  "warnings": []
+}

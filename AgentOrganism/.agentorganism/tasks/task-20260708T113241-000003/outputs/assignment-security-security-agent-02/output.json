@@ -1,0 +1,22 @@
+{
+  "agent_id": "security-agent-02",
+  "artifacts": [
+    "output.md"
+  ],
+  "assignment_id": "assignment-security-security-agent-02",
+  "findings": [
+    {
+      "body": "No secret-like files or unsafe command patterns found.",
+      "evidence": [],
+      "severity": "info",
+      "title": "No basic security warnings"
+    }
+  ],
+  "limitations": [
+    "Static pattern review only"
+  ],
+  "role": "security",
+  "schema_version": "0.1",
+  "status": "completed",
+  "warnings": []
+}

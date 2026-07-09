@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-07-08T11:15:15Z",
+  "differentiation_requests": [],
+  "missing_capabilities": [],
+  "rationale": [
+    "documentation-agent-02 selected for documentation because it is ready",
+    "testing-agent-01 selected for testing because it is ready",
+    "security-agent-01 selected for security because it is degraded"
+  ],
+  "rejected_candidates": [],
+  "schema_version": "0.1",
+  "selected_agents": [
+    "documentation-agent-02",
+    "testing-agent-01",
+    "security-agent-01"
+  ],
+  "task_id": "task-20260708T111515-000002"
+}

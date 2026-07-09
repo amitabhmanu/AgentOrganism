@@ -1,0 +1,295 @@
+{
+  "agents": [
+    {
+      "agent_id": "product-agent-04",
+      "contract": {
+        "agent_id": "product-agent-04",
+        "capabilities": [
+          "use_case_analysis",
+          "acceptance_criteria"
+        ],
+        "commands_allowed": [],
+        "commands_forbidden": [
+          "publish",
+          "delete"
+        ],
+        "confidence": 0.8,
+        "description": "Turns a simple use case into acceptance criteria.",
+        "evaluation_commands": [],
+        "inputs_supported": [
+          "task_request"
+        ],
+        "limitations": [
+          "does not implement code"
+        ],
+        "lineage_ref": "C:\\Users\\Amitabh\\projects\\AgentOrganism\\.agentorganism\\agentmitosis-lineage.json",
+        "outputs_produced": [
+          "acceptance_criteria",
+          "findings_json"
+        ],
+        "readiness": "ready",
+        "role": "product",
+        "tools_required": []
+      },
+      "created_at": "2026-07-08T12:39:27Z",
+      "failure_count": 0,
+      "generation": 1,
+      "health": "ready",
+      "last_evaluation": {
+        "evaluated_at": "2026-07-08T12:39:27Z",
+        "evaluation_path": "C:\\Users\\Amitabh\\projects\\AgentOrganism-agents\\product-agent-04\\.agentmitosis\\evaluation\\latest.json",
+        "evidence": [
+          "AgentMitosis readiness ready"
+        ],
+        "readiness": "ready"
+      },
+      "lineage": {
+        "agentmitosis_clone_id": "product-agent-04",
+        "generation": 1,
+        "lineage_path": "C:\\Users\\Amitabh\\projects\\AgentOrganism\\.agentorganism\\agentmitosis-lineage.json",
+        "parent_agent_id": "stem-agent"
+      },
+      "load": 0.0,
+      "parent_agent_id": "stem-agent",
+      "role": "product",
+      "updated_at": "2026-07-08T12:39:35Z",
+      "workspace": "C:\\Users\\Amitabh\\projects\\AgentOrganism-agents\\product-agent-04"
+    },
+    {
+      "agent_id": "developer-agent-04",
+      "contract": {
+        "agent_id": "developer-agent-04",
+        "capabilities": [
+          "python_implementation",
+          "artifact_generation",
+          "specialization_request",
+          "string_implementation"
+        ],
+        "commands_allowed": [],
+        "commands_forbidden": [
+          "publish",
+          "delete"
+        ],
+        "confidence": 0.8,
+        "description": "Implements small Python use cases in task artifact workspaces or requests super-specialists.",
+        "evaluation_commands": [],
+        "inputs_supported": [
+          "task_request",
+          "acceptance_criteria"
+        ],
+        "limitations": [
+          "writes only to task output artifacts in MVP"
+        ],
+        "lineage_ref": "C:\\Users\\Amitabh\\projects\\AgentOrganism\\.agentorganism\\agentmitosis-lineage.json",
+        "outputs_produced": [
+          "python_source",
+          "pytest_tests",
+          "findings_json",
+          "specialization_request"
+        ],
+        "readiness": "ready",
+        "role": "developer",
+        "tools_required": []
+      },
+      "created_at": "2026-07-08T12:39:29Z",
+      "failure_count": 0,
+      "generation": 1,
+      "health": "ready",
+      "last_evaluation": {
+        "evaluated_at": "2026-07-08T12:39:29Z",
+        "evaluation_path": "C:\\Users\\Amitabh\\projects\\AgentOrganism-agents\\developer-agent-04\\.agentmitosis\\evaluation\\latest.json",
+        "evidence": [
+          "AgentMitosis readiness ready"
+        ],
+        "readiness": "ready"
+      },
+      "lineage": {
+        "agentmitosis_clone_id": "developer-agent-04",
+        "generation": 1,
+        "lineage_path": "C:\\Users\\Amitabh\\projects\\AgentOrganism\\.agentorganism\\agentmitosis-lineage.json",
+        "parent_agent_id": "stem-agent"
+      },
+      "load": 0.0,
+      "parent_agent_id": "stem-agent",
+      "role": "developer",
+      "updated_at": "2026-07-08T12:39:35Z",
+      "workspace": "C:\\Users\\Amitabh\\projects\\AgentOrganism-agents\\developer-agent-04"
+    },
+    {
+      "agent_id": "math-developer-agent-03",
+      "contract": {
+        "agent_id": "math-developer-agent-03",
+        "capabilities": [
+          "math_implementation",
+          "python_implementation",
+          "artifact_generation"
+        ],
+        "commands_allowed": [],
+        "commands_forbidden": [
+          "publish",
+          "delete"
+        ],
+        "confidence": 0.8,
+        "description": "Implements small arithmetic Python use cases.",
+        "evaluation_commands": [],
+        "inputs_supported": [
+          "task_request",
+          "acceptance_criteria"
+        ],
+        "limitations": [
+          "focused on deterministic arithmetic utilities in MVP"
+        ],
+        "lineage_ref": "C:\\Users\\Amitabh\\projects\\AgentOrganism\\.agentorganism\\agentmitosis-lineage.json",
+        "outputs_produced": [
+          "python_source",
+          "pytest_tests",
+          "findings_json"
+        ],
+        "readiness": "ready",
+        "role": "math-developer",
+        "tools_required": []
+      },
+      "created_at": "2026-07-08T12:39:31Z",
+      "failure_count": 0,
+      "generation": 1,
+      "health": "ready",
+      "last_evaluation": {
+        "evaluated_at": "2026-07-08T12:39:31Z",
+        "evaluation_path": "C:\\Users\\Amitabh\\projects\\AgentOrganism-agents\\math-developer-agent-03\\.agentmitosis\\evaluation\\latest.json",
+        "evidence": [
+          "AgentMitosis readiness ready"
+        ],
+        "readiness": "ready"
+      },
+      "lineage": {
+        "agentmitosis_clone_id": "math-developer-agent-03",
+        "generation": 1,
+        "lineage_path": "C:\\Users\\Amitabh\\projects\\AgentOrganism\\.agentorganism\\agentmitosis-lineage.json",
+        "parent_agent_id": "stem-agent"
+      },
+      "load": 0.0,
+      "parent_agent_id": "stem-agent",
+      "role": "math-developer",
+      "updated_at": "2026-07-08T12:39:35Z",
+      "workspace": "C:\\Users\\Amitabh\\projects\\AgentOrganism-agents\\math-developer-agent-03"
+    },
+    {
+      "agent_id": "testing-agent-05",
+      "contract": {
+        "agent_id": "testing-agent-05",
+        "capabilities": [
+          "test_discovery",
+          "test_execution",
+          "test_gap_analysis"
+        ],
+        "commands_allowed": [
+          "python -m pytest"
+        ],
+        "commands_forbidden": [
+          "publish",
+          "delete"
+        ],
+        "confidence": 0.8,
+        "description": "Discovers tests, runs allowed test commands, and reports test gaps.",
+        "evaluation_commands": [
+          "python -m pytest"
+        ],
+        "inputs_supported": [
+          "workspace_path"
+        ],
+        "limitations": [
+          "does not edit production code in MVP"
+        ],
+        "lineage_ref": "C:\\Users\\Amitabh\\projects\\AgentOrganism\\.agentorganism\\agentmitosis-lineage.json",
+        "outputs_produced": [
+          "test_report",
+          "findings_json"
+        ],
+        "readiness": "ready",
+        "role": "testing",
+        "tools_required": []
+      },
+      "created_at": "2026-07-08T12:39:33Z",
+      "failure_count": 0,
+      "generation": 1,
+      "health": "ready",
+      "last_evaluation": {
+        "evaluated_at": "2026-07-08T12:39:33Z",
+        "evaluation_path": "C:\\Users\\Amitabh\\projects\\AgentOrganism-agents\\testing-agent-05\\.agentmitosis\\evaluation\\latest.json",
+        "evidence": [
+          "AgentMitosis readiness ready"
+        ],
+        "readiness": "ready"
+      },
+      "lineage": {
+        "agentmitosis_clone_id": "testing-agent-05",
+        "generation": 1,
+        "lineage_path": "C:\\Users\\Amitabh\\projects\\AgentOrganism\\.agentorganism\\agentmitosis-lineage.json",
+        "parent_agent_id": "stem-agent"
+      },
+      "load": 0.0,
+      "parent_agent_id": "stem-agent",
+      "role": "testing",
+      "updated_at": "2026-07-08T12:39:38Z",
+      "workspace": "C:\\Users\\Amitabh\\projects\\AgentOrganism-agents\\testing-agent-05"
+    },
+    {
+      "agent_id": "security-agent-05",
+      "contract": {
+        "agent_id": "security-agent-05",
+        "capabilities": [
+          "secret_pattern_scanning",
+          "unsafe_command_review"
+        ],
+        "commands_allowed": [],
+        "commands_forbidden": [
+          "publish",
+          "delete"
+        ],
+        "confidence": 0.8,
+        "description": "Checks for secret-like files and unsafe local patterns.",
+        "evaluation_commands": [],
+        "inputs_supported": [
+          "workspace_path"
+        ],
+        "limitations": [
+          "not a professional security audit",
+          "no network vulnerability database in MVP"
+        ],
+        "lineage_ref": "C:\\Users\\Amitabh\\projects\\AgentOrganism\\.agentorganism\\agentmitosis-lineage.json",
+        "outputs_produced": [
+          "security_report",
+          "findings_json"
+        ],
+        "readiness": "ready",
+        "role": "security",
+        "tools_required": []
+      },
+      "created_at": "2026-07-08T12:39:35Z",
+      "failure_count": 0,
+      "generation": 1,
+      "health": "ready",
+      "last_evaluation": {
+        "evaluated_at": "2026-07-08T12:39:35Z",
+        "evaluation_path": "C:\\Users\\Amitabh\\projects\\AgentOrganism-agents\\security-agent-05\\.agentmitosis\\evaluation\\latest.json",
+        "evidence": [
+          "AgentMitosis readiness ready"
+        ],
+        "readiness": "ready"
+      },
+      "lineage": {
+        "agentmitosis_clone_id": "security-agent-05",
+        "generation": 1,
+        "lineage_path": "C:\\Users\\Amitabh\\projects\\AgentOrganism\\.agentorganism\\agentmitosis-lineage.json",
+        "parent_agent_id": "stem-agent"
+      },
+      "load": 0.0,
+      "parent_agent_id": "stem-agent",
+      "role": "security",
+      "updated_at": "2026-07-08T12:39:38Z",
+      "workspace": "C:\\Users\\Amitabh\\projects\\AgentOrganism-agents\\security-agent-05"
+    }
+  ],
+  "schema_version": "0.1",
+  "updated_at": "2026-07-08T12:39:38Z"
+}

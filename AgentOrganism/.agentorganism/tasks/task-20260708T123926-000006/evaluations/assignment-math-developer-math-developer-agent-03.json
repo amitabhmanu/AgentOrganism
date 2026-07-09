@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "details": "assignment output generated",
+      "name": "output_exists",
+      "status": "passed"
+    }
+  ],
+  "completed_at": "2026-07-08T12:39:35Z",
+  "evidence": [
+    "assignment-math-developer-math-developer-agent-03"
+  ],
+  "schema_version": "0.1",
+  "started_at": "2026-07-08T12:39:35Z",
+  "status": "passed",
+  "subject_id": "assignment-math-developer-math-developer-agent-03",
+  "subject_type": "assignment",
+  "warnings": []
+}

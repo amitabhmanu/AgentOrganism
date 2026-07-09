@@ -1,0 +1,41 @@
+{
+  "agentmitosis_available": true,
+  "authority": [
+    "differentiate_agents",
+    "register_agents",
+    "route_tasks"
+  ],
+  "capabilities": [
+    "self_model_generation",
+    "agent_registry_management",
+    "task_routing",
+    "workflow_orchestration"
+  ],
+  "created_at": "2026-07-08T12:39:15Z",
+  "evidence": [
+    "AgentMitosis import succeeded"
+  ],
+  "known_organs": [
+    "quality-review",
+    "software-development"
+  ],
+  "known_roles": [
+    "api-developer",
+    "developer",
+    "documentation",
+    "frontend",
+    "math-developer",
+    "product",
+    "release",
+    "security",
+    "testing",
+    "unit-test-specialist"
+  ],
+  "limitations": [
+    "does not perform unrestricted autonomous edits",
+    "requires AgentMitosis for clone materialization"
+  ],
+  "schema_version": "0.1",
+  "stem_agent_id": "stem-agent",
+  "updated_at": "2026-07-08T12:39:15Z"
+}

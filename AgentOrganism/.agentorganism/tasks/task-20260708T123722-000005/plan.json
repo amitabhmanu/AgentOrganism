@@ -1,0 +1,50 @@
+{
+  "evaluation_criteria": [
+    "capability graph roles produced outputs"
+  ],
+  "integration_strategy": "software_delivery_report",
+  "required_capabilities": [
+    "math_implementation",
+    "python_implementation",
+    "secret_pattern_scanning",
+    "test_execution",
+    "use_case_analysis"
+  ],
+  "required_roles": [
+    "math-developer",
+    "developer",
+    "security",
+    "testing",
+    "product"
+  ],
+  "schema_version": "0.1",
+  "steps": [
+    {
+      "capabilities": [],
+      "role": "math-developer",
+      "step_id": "math-developer-task"
+    },
+    {
+      "capabilities": [],
+      "role": "developer",
+      "step_id": "developer-task"
+    },
+    {
+      "capabilities": [],
+      "role": "security",
+      "step_id": "security-task"
+    },
+    {
+      "capabilities": [],
+      "role": "testing",
+      "step_id": "testing-task"
+    },
+    {
+      "capabilities": [],
+      "role": "product",
+      "step_id": "product-task"
+    }
+  ],
+  "task_id": "task-20260708T123722-000005",
+  "workflow_type": "software-development"
+}

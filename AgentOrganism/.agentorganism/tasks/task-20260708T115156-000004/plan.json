@@ -1,0 +1,43 @@
+{
+  "evaluation_criteria": [
+    "all required roles produced outputs"
+  ],
+  "integration_strategy": "software_delivery_report",
+  "required_capabilities": [
+    "use_case_analysis",
+    "python_implementation",
+    "test_execution",
+    "secret_pattern_scanning"
+  ],
+  "required_roles": [
+    "product",
+    "developer",
+    "testing",
+    "security"
+  ],
+  "schema_version": "0.1",
+  "steps": [
+    {
+      "capabilities": [],
+      "role": "product",
+      "step_id": "product-review"
+    },
+    {
+      "capabilities": [],
+      "role": "developer",
+      "step_id": "developer-review"
+    },
+    {
+      "capabilities": [],
+      "role": "testing",
+      "step_id": "testing-review"
+    },
+    {
+      "capabilities": [],
+      "role": "security",
+      "step_id": "security-review"
+    }
+  ],
+  "task_id": "task-20260708T115156-000004",
+  "workflow_type": "software-development"
+}

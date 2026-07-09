@@ -1,0 +1,18 @@
+{
+  "artifact_type": "lineage_store",
+  "entries": [
+    {
+      "clone_id": "child-agent",
+      "clone_manifest_hash": "c73854c9899d494d0d920db1668acce227283eda27edabd8da9f6fcbb5de00ee",
+      "clone_workspace": "C:\\Users\\Amitabh\\AppData\\Local\\Temp\\pytest-of-Amitabh\\pytest-50\\test_cli_inspect_encode_clone_0\\agents\\child-agent",
+      "created_at": "2026-07-09T07:46:41Z",
+      "evaluation_readiness": "ready_with_warnings",
+      "parent_manifest_hash": "7a893fd5fb0bb89f507708a194befff67dadc193bd788f2dfbee5864561690ef",
+      "parent_workspace": "C:\\Users\\Amitabh\\projects\\self-cloning-agent\\AgentMitosis\\tests\\fixtures\\sample_agent",
+      "specializations": [],
+      "status": "completed",
+      "updated_at": "2026-07-09T07:46:41Z"
+    }
+  ],
+  "schema_version": "0.1"
+}
